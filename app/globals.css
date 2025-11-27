@@ -1,0 +1,12 @@
+/* Reset + global styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #f7f7f8;
+  color: #111;
+}
